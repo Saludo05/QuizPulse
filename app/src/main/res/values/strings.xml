@@ -1,0 +1,115 @@
+<resources>
+    <string name="app_name">Quiz Pulse</string>
+    <string name="app_tagline">Test your knowledge, beat the clock!</string>
+
+    <!-- Hints -->
+    <string name="hint_pin">Enter 6-Digit PIN</string>
+    <string name="hint_nickname">Enter Nickname</string>
+    <string name="hint_player_name">Enter your name</string>
+
+    <!-- Buttons -->
+    <string name="btn_join_room">Join Room</string>
+    <string name="btn_create_room">Create a Quiz Room</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_start_game">🚀 Start Game</string>
+    <string name="btn_leave_room">Leave Room</string>
+    <string name="btn_back_home">Back to Home</string>
+    <string name="btn_save_changes">Save Changes</string>
+    <string name="btn_play_again">Play Again</string>
+    <string name="btn_result">Result</string>
+
+    <!-- Titles / Headers -->
+    <string name="title_lobby">🛸 Lobby</string>
+    <string name="title_leaderboard">🏆 Leaderboard</string>
+    <string name="title_leaderboard_no_icon">Leaderboard</string>
+    <string name="title_profile">👤 Your Profile</string>
+    <string name="title_settings">Game Settings</string>
+    <string name="title_rankings">Top 3 Rankings</string>
+    <string name="title_statistics">📊 Statistics</string>
+
+    <!-- Labels -->
+    <string name="label_share_pin">Share this PIN with your friends:</string>
+    <string name="label_waiting_players">Waiting for players...</string>
+    <string name="label_rank">Rank</string>
+    <string name="label_player">Player</string>
+    <string name="label_score">Score</string>
+    <string name="label_streak">Streak</string>
+    <string name="label_winner">Winner</string>
+    <string name="label_1st">1st</string>
+    <string name="label_2nd">2nd</string>
+    <string name="label_3rd">3rd</string>
+    <string name="label_top_players">Top Players of All Time</string>
+    <string name="label_tap_avatar">Tap to change avatar</string>
+    <string name="label_player_name">Player Name</string>
+    <string name="label_best_score">Best Score: %1$d</string>
+    <string name="label_total_games">Total Games: %1$d</string>
+    <string name="label_total_correct">Total Correct: %1$d</string>
+    <string name="label_accuracy">Accuracy: %1$d%%</string>
+    <string name="label_num_questions">Number of Questions</string>
+    <string name="label_time_per_question">Time per Question</string>
+    <string name="label_select_topic">Select Topic</string>
+    <string name="label_effects">Effects</string>
+    <string name="label_sound_effects">Sound Effects</string>
+    <string name="label_vibration">Vibration</string>
+    <string name="label_credits">Created by Jereme Saludo from BSCS 3-1</string>
+    <string name="label_final_score">Final Score: %1$d</string>
+    <string name="label_max_streak">Max Streak: %1$d</string>
+    <string name="label_rank_title">Current Rank</string>
+    <string name="rank_noob">Newbie</string>
+    <string name="rank_pro">Pro Quizzer</string>
+    <string name="rank_master">Quiz Master</string>
+    <string name="rank_legend">Legendary Pulse</string>
+
+    <!-- Feedback / Toasts -->
+    <string name="msg_home">Home</string>
+    <string name="msg_settings_saved">Settings saved!</string>
+    <string name="msg_name_empty">Name cannot be empty</string>
+    <string name="msg_name_saved">Name saved!</string>
+    <string name="msg_avatar_changed">Avatar changed!</string>
+    <string name="msg_correct">Correct!</string>
+    <string name="msg_wrong">Wrong!</string>
+    <string name="msg_times_up">⏰ Time\'s up!</string>
+    <string name="msg_correct_bonus">✅ Correct! +100</string>
+    <string name="btn_ready">Ready</string>
+    <string name="label_waiting_host">Waiting for Host...</string>
+    <string name="msg_need_players">Need at least 2 players!</string>
+    <string name="msg_fail_create">Failed to create room</string>
+    <string name="msg_fail_join">Failed to join</string>
+    <string name="msg_game_started">Game already started</string>
+    <string name="msg_room_not_found">Room not found</string>
+    <string name="msg_firebase_error">Firebase not initialized</string>
+    <string name="msg_room_full">Room is full (Max 4 players)</string>
+    <string name="msg_player_correct">🔥 %1$s got it right!</string>
+    <string name="title_complete">Quiz Complete!</string>
+    <string name="label_current_streak">Current Streak: %1$d</string>
+    <string name="btn_back_lobby">Back to Lobby</string>
+
+    <!-- Validation Errors -->
+    <string name="err_empty_field">This field cannot be empty</string>
+    <string name="err_invalid_email">Please enter a valid email address</string>
+    <string name="err_password_short">Password must be at least 6 characters</string>
+    <string name="err_passwords_dont_match">Passwords do not match</string>
+    <string name="err_invalid_pin">PIN must be exactly 6 digits</string>
+    <string name="err_nickname_empty">Please enter a nickname to join</string>
+    <string name="msg_processing">Processing, please wait...</string>
+
+    <!-- Teacher Quiz Creation -->
+    <string name="title_create_quiz">Create New Quiz</string>
+    <string name="hint_quiz_title">Enter Quiz Title</string>
+    <string name="label_questions_list">Questions in this Quiz</string>
+    <string name="btn_add_question">+ ADD NEW QUESTION</string>
+    <string name="btn_save_quiz">SAVE &amp; PUBLISH QUIZ</string>
+    <string name="title_add_question">Add Question</string>
+    <string name="hint_question">Type your question here...</string>
+    <string name="hint_option_a">Option A</string>
+    <string name="hint_option_b">Option B</string>
+    <string name="hint_option_c">Option C</string>
+    <string name="hint_option_d">Option D</string>
+    <string name="label_answer_key">Select Answer Key:</string>
+    <string name="msg_missing_info">Please fill all fields and select a correct answer.</string>
+    <string name="label_correct_answer">Correct Answer: %1$s</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_choose_avatar">Choose Avatar</string>
+    <string name="dialog_cancel">Cancel</string>
+</resources>

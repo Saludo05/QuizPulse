@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Theme / Material -->
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- App-specific -->
+    <color name="primary_indigo">#3F51B5</color>
+    <color name="secondary_cyan">#00BCD4</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_gray">#9E9E9E</color>
+    <color name="text_grey">#B0BEC5</color>
+    <color name="bg_dark_slate">#1A1A2E</color>
+    <color name="bg_dark">#1A1A2E</color>
+    <color name="bg_lighter">#2D2D44</color>
+    <color name="dark_background">#121212</color>
+
+    <!-- Feedback -->
+    <color name="success_green">#4CAF50</color>
+    <color name="error_red">#F44336</color>
+
+    <!-- Material defaults (for themes) -->
+    <color name="colorPrimary">@color/purple_500</color>
+    <color name="colorPrimaryDark">@color/purple_700</color>
+    <color name="colorAccent">@color/teal_200</color>
+    <color name="gold">#FFD700</color>
+    <color name="silver">#C0C0C0</color>
+    <color name="bronze">#CD7F32</color>
+
+    <color name="kahoot_red">#E21B3C</color>
+    <color name="kahoot_blue">#1368CE</color>
+    <color name="kahoot_yellow">#F0A500</color>
+    <color name="kahoot_green">#26890C</color>
+    <color name="kahoot_purple">#46178F</color>
+
+    <!-- Podium / Results Colors -->
+    <color name="bg_purple_dark">#2B1B54</color>
+    <color name="bg_purple_space">#2B1B54</color>
+    <color name="podium_gold">#FFD700</color>
+    <color name="podium_silver">#00BFFF</color>
+    <color name="podium_bronze">#FF8C00</color>
+    <color name="podium_text_dark">#1A1A1A</color>
+    <color name="list_bg">#3A296F</color>
+    <color name="list_bg_purple">#3A296F</color>
+    <color name="text_muted">#B0BEC5</color>
+
+</resources>

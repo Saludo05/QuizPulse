@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "463035889919",
+    "firebase_url": "https://quizpulse-final-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "quizpulse-final",
+    "storage_bucket": "quizpulse-final.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:463035889919:android:2e880220ee2868ae21f4ca",
+        "android_client_info": {
+          "package_name": "com.example.quizpulse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFb4MMbfu1bhKylLGfAT1oGzqQbIvCVJI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
